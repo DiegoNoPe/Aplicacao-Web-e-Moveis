@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Nogueira | Contato</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-normal tracking-normal dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300 min-h-screen flex flex-col justify-between">
+
+    <nav class="bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-lg fixed w-full z-50 top-0 transition-colors duration-300">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <span class="text-xl font-bold text-blue-600 dark:text-blue-400">Inicio</span>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Sobre mim</a>
+                    <a href="formacao.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Formação</a>
+                    <a href="portfolio.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Portfólio</a>
+                    <a href="contato.html" class="text-blue-600 dark:text-blue-400 font-bold transition">Contato</a>
+                    <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-300">
+                        <i id="theme-toggle-icon" class="fas fa-moon text-xl"></i>
+                    </button>
+                </div>
+                <div class="flex items-center md:hidden space-x-4">
+                    <button id="theme-toggle-mobile" class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-300">
+                        <i id="theme-toggle-icon-mobile" class="fas fa-moon text-lg"></i>
+                    </button>
+                    <button id="menu-btn" class="text-gray-600 dark:text-gray-300 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-900 px-4 pt-2 pb-4 space-y-3 border-t dark:border-gray-800">
+            <a href="index.html" class="block hover:text-blue-600 dark:hover:text-blue-400 py-2">Sobre mim</a>
+            <a href="formacao.html" class="block hover:text-blue-600 dark:hover:text-blue-400 py-2">Formação</a>
+            <a href="portfolio.html" class="block hover:text-blue-600 dark:hover:text-blue-400 py-2">Portfólio</a>
+            <a href="contato.html" class="block text-blue-600 dark:text-blue-400 font-bold py-2">Contato</a>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-24 flex-grow flex items-center">
+        <div class="max-w-5xl mx-auto px-4 text-center w-full">
+            <h2 class="text-3xl font-bold mb-4">Ficou com alguma dúvida?</h2>
+            <p class="mb-12 text-gray-600 dark:text-gray-400 max-w-lg mx-auto">Interessado em desenvolver algum projeto ou trocar ideias sobre engenharia de software? Entre em contato por qualquer um dos canais abaixo ou me envie uma mensagem direta!</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-white mb-16">
+                <a href="https://wa.me/5511971331549" target="_blank" class="bg-blue-600 dark:bg-blue-700 p-6 rounded-xl shadow-md hover:bg-blue-700 dark:hover:bg-blue-800 transition group">
+                    <i class="fas fa-phone-alt text-3xl mb-3 block group-hover:scale-110 transition duration-300"></i>
+                    <p class="font-bold text-lg">Telefone / WhatsApp</p>
+                    <p class="mt-2 text-sm opacity-90">11 97133-1549</p>
+                </a>
+                
+                <a href="mailto:diego.nogueira.pereira@hotmail.com" class="bg-blue-600 dark:bg-blue-700 p-6 rounded-xl shadow-md hover:bg-blue-700 dark:hover:bg-blue-800 transition group">
+                    <i class="fas fa-envelope text-3xl mb-3 block group-hover:scale-110 transition duration-300"></i>
+                    <p class="font-bold text-lg">E-mail</p>
+                    <p class="mt-2 text-sm opacity-90 break-all">diego.nogueira.pereira@hotmail.com</p>
+                </a>
+                
+                <div class="bg-blue-600 dark:bg-blue-700 p-6 rounded-xl shadow-md transition">
+                    <i class="fas fa-share-alt text-3xl mb-3 block"></i>
+                    <p class="font-bold text-lg mb-4">Redes Sociais</p>
+                    <div class="flex justify-center space-x-6 text-xl">
+                        <a href="https://www.linkedin.com/in/diego-nogueira-7a311937a/?locale=pt-BR" target="_blank" class="hover:text-blue-200 transition"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                        <span>|</span>
+                        <a href="https://github.com/dashboard" target="_blank" class="hover:text-gray-200 transition"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg border dark:border-gray-700">
+                <h3 class="text-2xl font-bold mb-6 text-gray-900 dark:text-white">Envie uma Mensagem</h3>
+                
+                <form id="meuFormulario" action="#" method="POST" class="space-y-6 text-left">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="nome" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="mensagem" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como posso ajudar ou qual a sua dúvida?" required
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300 transform hover:-translate-y-1 shadow-md">
+                        <i class="fas fa-paper-plane mr-2"></i> Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="py-8 bg-gray-900 text-gray-500 text-center text-sm dark:bg-black dark:text-gray-600 border-t dark:border-gray-900">
+        <p>&copy; 2026 Diego Nogueira Pereira. Criado com HTML, CSS (Tailwind) e JavaScript.</p>
+    </footer>
+
+    <script>
+        // Código do Menu Mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        // Código do Tema Escuro (Dark Mode)
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeToggleBtnMobile = document.getElementById('theme-toggle-mobile');
+        const themeToggleIcon = document.getElementById('theme-toggle-icon');
+        const themeToggleIconMobile = document.getElementById('theme-toggle-icon-mobile');
+
+        function toggleDarkMode() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                themeToggleIcon.className = 'fas fa-moon text-xl';
+                themeToggleIconMobile.className = 'fas fa-moon text-lg';
+                localStorage.setItem('color-theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                themeToggleIcon.className = 'fas fa-sun text-xl';
+                themeToggleIconMobile.className = 'fas fa-sun text-lg';
+                localStorage.setItem('color-theme', 'dark');
+            }
+        }
+        themeToggleBtn.addEventListener('click', toggleDarkMode);
+        themeToggleBtnMobile.addEventListener('click', toggleDarkMode);
+
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            themeToggleIcon.className = 'fas fa-sun text-xl';
+            themeToggleIconMobile.className = 'fas fa-sun text-lg';
+        }
+
+        // 2. VEJA AQUI: Adicionei a lógica do formulário e do alerta bem aqui no final
+        const formulario = document.getElementById('meuFormulario');
+        
+        formulario.addEventListener('submit', function(event) {
+            if (formulario.getAttribute('action') === '#') {
+                event.preventDefault(); 
+            }
+
+            // Exibe o alerta de sucesso
+            alert('Mensagem enviada com sucesso!');
+
+            // Limpa os campos do formulário para o próximo envio
+            formulario.reset();
+        });
+    </script>
+</body>
+</html>
